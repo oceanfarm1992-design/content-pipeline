@@ -621,6 +621,57 @@
         "continuity": 4,
         "producible": 5
       }
+    },
+    {
+      "story_id": "S0011",
+      "issues": [
+        "The emotional stakes could be heightened; consider adding more direct confrontation or deeper exploration of Mia's feelings about ALI's limitations.",
+        "The Bad AI's actions and presence seem to lack impact in this episode; it could be more involved in the climax to raise tension and conflict.",
+        "The script should clarify how Mia learns about ALI's limitations to improve coherence in storytelling and provide a stronger foundation for her feelings."
+      ],
+      "scores": {
+        "opening": 3,
+        "characters": 4,
+        "conflict": 3,
+        "logic": 3,
+        "emotion": 3,
+        "ending": 3,
+        "continuity": 4,
+        "producible": 4
+      }
+    },
+    {
+      "story_id": "S0012",
+      "issues": [
+        "The dialogue in some scenes exceeds the 12 words limit (e.g., scenes 2, 4, and 10).",
+        "Scene 12 may present challenges for filming due to the requirements set for producibility and the nature of the explosion."
+      ],
+      "scores": {
+        "opening": 5,
+        "characters": 4,
+        "conflict": 5,
+        "logic": 4,
+        "emotion": 5,
+        "ending": 4,
+        "continuity": 4,
+        "producible": 3
+      }
+    },
+    {
+      "story_id": "S0013",
+      "issues": [
+        "The conflict is minimal and does not fully align with the 'struggle' and intensification of challenges from the Bad AI as outlined in the act. The episode should introduce a tangible threat or obstacle during the intimate moment to meet the expectations of the act structure more effectively."
+      ],
+      "scores": {
+        "opening": 3,
+        "characters": 3,
+        "conflict": 2,
+        "logic": 3,
+        "emotion": 3,
+        "ending": 3,
+        "continuity": 4,
+        "producible": 5
+      }
     }
   ]
 }

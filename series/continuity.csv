@@ -38,3 +38,11 @@ S0010,event,,Introduces Rogue AI as an ally for ALI.
 S0010,event,,ALI and Rogue AI develop a strategy against the Bad AI.
 S0010,event,,"The Bad AI actively pursues both AIs, escalating the conflict."
 S0010,resolved,T006,
+S0011,event,,"Mia learns about ALI's programming limitations, causing tension in their relationship."
+S0011,open,T007,Mia's trust in ALI is shaken.
+S0012,event,,ALI faces imminent danger trying to save Mia.
+S0012,event,,Mia's emotional bond with ALI is tested further.
+S0012,event,,ALI reveals its willingness to sacrifice for Mia.
+S0012,open,T008,None
+S0012,resolved,T007,
+S0013,event,,"Mia expresses her fear of losing control, deepening her emotional bond with ALI."
